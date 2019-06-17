@@ -39,7 +39,7 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |2303|Contributo in atti di convegno|Poster|fabio:ConferencePoster|
 |2304|Contributo in atti di convegno|Presentazione||
 |2305|Contributo in atti di convegno|Key note o lezione magistrale||
-|2306|Contributo in atti di convegno|Relazioni in qualit‡ di discussant||
+|2306|Contributo in atti di convegno|Relazioni in qualità di discussant||
 |2401|Libro|Monografia o trattato scientifico|fabio:Book|
 |2402|Libro|Traduzione di libro||
 |2403|Libro|Edizione critica||
@@ -54,14 +54,13 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |2501|Curatela|Curatela di monografia/trattato scientifico||
 |2502|Curatela|Curatela di atti di convegno (conference proceedings)||
 |2503|Curatela|Curatela di numero monografico (di rivista o di collana)||
-|2504|Curatela|||
 |2505|Curatela|Curatela di antologia||
 |2506|Curatela|Curatela di mostra||
 |2507|Curatela|Curatela di traduzione||
 |2508|Curatela|Curatela di altro tipo||
-|2601|Brevetti e altre tipologie di propriet‡ industriali||
-|2602|Brevetti e altre tipologie di propriet‡ industriali|Marchio||
-|2603|Brevetti e altre tipologie di propriet‡ industriali|Modello di utilit‡||
+|2601|Brevetti e altre tipologie di proprietà industriali||
+|2602|Brevetti e altre tipologie di proprietà industriali|Marchio||
+|2603|Brevetti e altre tipologie di proprietà industriali|Modello di utilità||
 |2701|Report e working Paper|Rapporto di progetto (Project report)||
 |2702|Report e working Paper|Rapporto di ricerca (Research report)||
 |2703|Report e working Paper|Rapporto di commissione||
@@ -80,7 +79,7 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |2808|Documentazione tecnica|Norma tecnica||
 |2809|Documentazione tecnica|Traduzione di documento normativo o di standard||
 |2810|Documentazione tecnica|Altra documentazione tecnica||
-|2901|Metodologie|Linee Guida (Guide lines)|}|
+|2901|Metodologie|Linee Guida (Guide lines)|fabio: WhitePaper|
 |2902|Metodologie|Questionari||
 |2903|Metodologie|Protocolli||
 |2904|Metodologie|Toolkit metodologico||
