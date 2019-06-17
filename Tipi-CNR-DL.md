@@ -1,6 +1,7 @@
-Questa pagina contiene una tabella che permette la conversione dai tipi usati nel sistema CNR-DL al modello di ingresso EcoDigit.
+Questa pagina contiene le indicazioni che permettono la conversione dei dati del sistema CNR-DL al modello di ingresso EcoDigit.
 
 ### Namespace
+
 |prefix|value|
 |-|-|
 |frbr|http://purl.org/vocab/frbr/core#|
@@ -21,11 +22,16 @@ Dove è presente una classe specifica nel modello di ingresso EcoDigit usare frb
 |Contributo in atti di convegno|fabio:ProceedingsPaper|
 |Libro|fabio:Book|
 |Curatela||
-|Brevetti e altre tipologie di proprietà industrial|fabio:Patent|
+|Brevetti e altre tipologie di proprietà industrial||
 |Report e working Paper|fabio:Report|
+|Documentazione tecnica||
+|Metodologie||
+|Tesi|fabio:Thesis|
+|Altra tipologia||
 
 
-## Tabella di conversione
+## Tabella di conversione completa
+
 |ID Tipo CNR-DL|Tipo CNR-DL|Sottotipo CNR-DL|Classe modello di ingresso EcoDigit|
 |-|-|-|-|
 |2101|Contributo in rivista|Articolo in rivista|fabio:JournalArticle|
@@ -70,7 +76,7 @@ Dove è presente una classe specifica nel modello di ingresso EcoDigit usare frb
 |2506|Curatela|Curatela di mostra||
 |2507|Curatela|Curatela di traduzione||
 |2508|Curatela|Curatela di altro tipo||
-|2601|Brevetti e altre tipologie di proprietà industriali||
+|2601|Brevetti e altre tipologie di proprietà industriali|fabio:Patent|
 |2602|Brevetti e altre tipologie di proprietà industriali|Marchio||
 |2603|Brevetti e altre tipologie di proprietà industriali|Modello di utilità||
 |2701|Report e working Paper|Rapporto di progetto (Project report)||
