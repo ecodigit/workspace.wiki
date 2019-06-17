@@ -100,7 +100,7 @@ Dove non è stato possibile associare una classe specifica al tipo presente nell
 |3101|Altra tipologia|Composizione||
 |3102|Altra tipologia|Progetto|ontopia-project:Project|
 |3103|Altra tipologia|Performance||
-|3104|Altra tipologia|Banca dati||
+|3104|Altra tipologia|Banca dati|fabio:Dataset|
 |3105|Altra tipologia|Software|fabio:ComputerProgram|
 |3106|Altra tipologia|Cartografia||
 |3107|Altra tipologia|Prodotto multimediale||
