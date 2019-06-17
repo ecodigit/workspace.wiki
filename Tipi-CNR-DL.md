@@ -84,7 +84,7 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |2903|Metodologie|Protocolli||
 |2904|Metodologie|Toolkit metodologico||
 |2905|Metodologie|Altra metodologia||
-|3001|Tesi|Tesi||
+|3001|Tesi|Tesi|fabio:Thesis|
 |3101|Altra tipologia|Composizione||
 |3102|Altra tipologia|Progetto||
 |3103|Altra tipologia|Performance||
