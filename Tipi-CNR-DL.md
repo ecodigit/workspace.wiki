@@ -11,7 +11,7 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |Contributo in rivista|fabio:Article|
 |Contributo in volume|fabio:Chapter|
 |Contributo in atti di convegno|fabio:ProceedingsPaper|
-
+|Libro|fabio:Book|
 
 ## Tabella di conversione
 |ID Tipo CNR-DL|Tipo CNR-DL|Sottotipo CNR-DL|Classe modello di ingresso EcoDigit|
