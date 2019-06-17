@@ -8,16 +8,21 @@ Questa pagina contiene le indicazioni che permettono la conversione dei dati del
 |fabio|[http://purl.org/spar/fabio/](https://w3id.org/spar/fabio)|
 |ontopia-project|https://w3id.org/italia/onto/Project/|
 
-### Regola generale
+### Regole generali
 
-Dove è presente una classe specifica nel modello di ingresso EcoDigit usare frbr:Work
+1. Ogni entità proveniente dalla CNR-DL apparterrà ad una classe che sarà generata a partire dalla classificazione della CNR-DL. 
+L'URI della classe viene costruita come concatenando la stringa `https://w3id.org/ecodigit/publication/CNR_DL_TYPE_` con l'ID del tipo corrispondente nella CNR-DL. Ad esempio, l'URI della classe **Contributo in Volume** (ID: **2201**) sarà `https://w3id.org/ecodigit/publication/CNR_DL_TYPE_2201`
+
+2. Ogni entità avrà come tipo `fabio:Work`
+
+3. Inoltre, se presente una mappatura specifica per il tipo della CNR-DL (vedi tabelle seguenti), asserire che l'oggetto importato appartiene alla corrispondente classe del modello di ingresso EcoDigit. Ad esempio, per Contributo in Volume (ID: **2201**), bisognerà asserire che l'oggetto sarà di tipo `fabio:Chapter`. 
 
 
 ### Tabella di conversione per categorie principali
 
 |Tipo CNR-DL|Classe modello di ingresso EcoDigit|
 |-|-|
-|Contributo in rivista|fabio:Article|
+|Contributo in rivista|fabio:Article||
 |Contributo in volume|fabio:Chapter|
 |Contributo in atti di convegno|fabio:ProceedingsPaper|
 |Libro|fabio:Book|
