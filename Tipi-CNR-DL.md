@@ -1,6 +1,8 @@
 Questa pagina contiene una tabella che permette la conversione dai tipi usati nel sistema CNR-DL al modello di ingresso EcoDigit.
 
 ## Namespace
+|prefix|value|
+|-|-|
 |fabio|http://purl.org/spar/fabio/|
 
 ## Tabella di conversione per categorie principali
