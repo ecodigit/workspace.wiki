@@ -1,17 +1,29 @@
 Questa pagina contiene una tabella che permette la conversione dai tipi usati nel sistema CNR-DL al modello di ingresso EcoDigit.
 
-## Namespace
+### Namespace
 |prefix|value|
 |-|-|
+|frbr|http://purl.org/vocab/frbr/core#|
 |fabio|[http://purl.org/spar/fabio/](https://w3id.org/spar/fabio)|
+|ontopia-project|https://w3id.org/italia/onto/Project/|
 
-## Tabella di conversione per categorie principali
+### Linea guida principale
+
+Dove non è stato possibile associare una classe specifica al tipo presente nella CNR-DL usare frbr:Work
+
+
+### Tabella di conversione per categorie principali
+
 |Tipo CNR-DL|Classe modello di ingresso EcoDigit|
 |-|-|
 |Contributo in rivista|fabio:Article|
 |Contributo in volume|fabio:Chapter|
 |Contributo in atti di convegno|fabio:ProceedingsPaper|
 |Libro|fabio:Book|
+|Curatela||
+|Brevetti e altre tipologie di proprietà industrial|fabio:Patent|
+|Report e working Paper|fabio:Report|
+
 
 ## Tabella di conversione
 |ID Tipo CNR-DL|Tipo CNR-DL|Sottotipo CNR-DL|Classe modello di ingresso EcoDigit|
@@ -48,7 +60,7 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |2406|Libro|Indice|fabio:Index|
 |2407|Libro|Pubblicazione di fonti inedite||
 |2408|Libro|Manuale/libro di testo||
-|2409|Libro|Bibliografia||
+|2409|Libro|Bibliografia|fabio:Biography|
 |2410|Libro|Catalogo||
 |2411|Libro|Antologia|fabio:Anthology|
 |2501|Curatela|Curatela di monografia/trattato scientifico||
@@ -86,10 +98,10 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |2905|Metodologie|Altra metodologia||
 |3001|Tesi|Tesi|fabio:Thesis|
 |3101|Altra tipologia|Composizione||
-|3102|Altra tipologia|Progetto||
+|3102|Altra tipologia|Progetto|ontopia-project:Project|
 |3103|Altra tipologia|Performance||
 |3104|Altra tipologia|Banca dati||
-|3105|Altra tipologia|Software||
+|3105|Altra tipologia|Software|fabio:ComputerProgram|
 |3106|Altra tipologia|Cartografia||
 |3107|Altra tipologia|Prodotto multimediale||
 |3108|Altra tipologia|Disegno||
@@ -98,8 +110,8 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |3111|Altra tipologia|Esposizione||
 |3112|Altra tipologia|Manufatto e relativi progetti||
 |3113|Altra tipologia|Prototipo d'arte e relativi progetti||
-|3114|Altra tipologia|Dataset||
-|3115|Altra tipologia|Sito web||
+|3114|Altra tipologia|Dataset|fabio:Dataset|
+|3115|Altra tipologia|Sito web|fabio:WebSite|
 |3116|Altra tipologia|Materiale didattico||
 |3117|Altra tipologia|Contributo in pubblicazione non scientifica||
 |3119|Altra tipologia|Pubblicazione ed edizione critica di fonti inedite||
