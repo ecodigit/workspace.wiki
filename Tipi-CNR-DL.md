@@ -7,9 +7,9 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 |fabio|[http://purl.org/spar/fabio/](https://w3id.org/spar/fabio)|
 |ontopia-project|https://w3id.org/italia/onto/Project/|
 
-### Linea guida principale
+### Regola generale
 
-Dove non è stato possibile associare una classe specifica al tipo presente nella CNR-DL usare frbr:Work
+Dove è presente una classe specifica nel modello di ingresso EcoDigit usare frbr:Work
 
 
 ### Tabella di conversione per categorie principali
