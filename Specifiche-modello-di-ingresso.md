@@ -5,6 +5,7 @@ Questo Wiki contiene le linee guida per specificare i dati seguendo il modello d
 - [[Progetto|Progetto]]
 - [[Pubblicazione|Pubblicazione]] 
 - [[Oggetto|Oggetto]]
+- [[Provenance entità|Provenance]]
 
 Nelle seguenti pagine vengono fornite delle ulteriori indicazioni al fine di supportare la conversione dal modello dati sorgente al modello di ingresso EcoDigit.
 
