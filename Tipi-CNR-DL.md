@@ -3,7 +3,7 @@ Questa pagina contiene una tabella che permette la conversione dai tipi usati ne
 ## Namespace
 |prefix|value|
 |-|-|
-|fabio|http://purl.org/spar/fabio/|
+|fabio|[http://purl.org/spar/fabio/](https://w3id.org/spar/fabio)|
 
 ## Tabella di conversione per categorie principali
 |Tipo CNR-DL|Classe modello di ingresso EcoDigit|
