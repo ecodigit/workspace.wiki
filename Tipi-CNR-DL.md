@@ -1,6 +1,18 @@
-Questa pagina contiene una tabella che permette la conversione dai tipi usati nel sistema CNR-DL al modello di ingresso EcoDigit
+Questa pagina contiene una tabella che permette la conversione dai tipi usati nel sistema CNR-DL al modello di ingresso EcoDigit.
 
-|ID Tipo CNR-DL|Tipo CNR-DL|Sottotipo CNR-DL|Tipo modello di ingresso EcoDigit|
+## Namespace
+|fabio|http://purl.org/spar/fabio/|
+
+## Tabella di conversione per categorie principali
+|Tipo CNR-DL|Classe modello di ingresso EcoDigit|
+|-|-|
+|Contributo in rivista|fabio:Article|
+|Contributo in volume|fabio:Chapter|
+|Contributo in atti di convegno|fabio:ProceedingsPaper|
+
+
+## Tabella di conversione
+|ID Tipo CNR-DL|Tipo CNR-DL|Sottotipo CNR-DL|Classe modello di ingresso EcoDigit|
 |-|-|-|-|
 |2101|Contributo in rivista|Articolo in rivista|fabio:JournalArticle|
 |2102|Contributo in rivista|Traduzione in rivista|}|
