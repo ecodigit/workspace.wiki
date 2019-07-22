@@ -46,47 +46,67 @@ Associare all'attività:
 <prov:Entity rdf:about="https://example.org/resource">
 		<prov:wasGeneratedBy>
 			<prov:Activity>
-				<rdfs:comment><![CDATA[Attività di inserimento, unione e triplificazione delle informazioni riguardanti le pubblicazioni.]]></rdfs:comment>
+				...
 				<prov:wasAssociatedWith>
-					<rdf:Description
-						rdf:about="https://w3id.org/italia/data/organization/support-unit/cnr-Z6HZEH/stlab">
-						<foaf:name><![CDATA[Istituto di Scienze e Tecnologie della Cognizione del CNR - Semantic Technology Lab (STLab)]]></foaf:name>
-					</rdf:Description>
+					<foaf:Agent rdf:about="https://w3id.org/ecodigit/person/mario.rossi">
+						<foaf:name>Mario Rossi</foaf:name>
+					</foaf:Agent>
+					...
 				</prov:wasAssociatedWith>
-				<prov:used
-					rdf:resource="https://doi.org/10.1007/978-3-319-54499-1_1" />
-				<prov:startedAtTime
-					rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:startedAtTime>
-				<prov:endedAtTime
-					rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:endedAtTime>
 			</prov:Activity>
 		</prov:wasGeneratedBy>
 	</prov:Entity>
 ```
 
-3. Le  
-
-
-
+3. Eventualmente, una o più fonti, specificate con la proprietà ``prov:used`` (indicate con delle URL) usate per produrre i dati.
 
 ```
 <prov:Entity rdf:about="https://example.org/resource">
 		<prov:wasGeneratedBy>
 			<prov:Activity>
-				<rdfs:comment><![CDATA[Attività di inserimento, unione e triplificazione delle informazioni riguardanti le pubblicazioni.]]></rdfs:comment>
-				<prov:wasAssociatedWith>
-					<rdf:Description
-						rdf:about="https://w3id.org/italia/data/organization/support-unit/cnr-Z6HZEH/stlab">
-						<foaf:name><![CDATA[Istituto di Scienze e Tecnologie della Cognizione del CNR - Semantic Technology Lab (STLab)]]></foaf:name>
-					</rdf:Description>
-				</prov:wasAssociatedWith>
-				<prov:used
-					rdf:resource="https://doi.org/10.1007/978-3-319-54499-1_1" />
-				<prov:startedAtTime
-					rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:startedAtTime>
-				<prov:endedAtTime
-					rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:endedAtTime>
+				...
+				<prov:used rdf:resource="https://example.org/fonte1" />
+				...
 			</prov:Activity>
 		</prov:wasGeneratedBy>
 	</prov:Entity>
+```
+4. Eventualmente, l'inizio e la fine dell'attività di produzione dei dati, specificate rispettivamente con le proprietà ``prov:startedatTime`` e ``prov:endedAtTime``.
+
+```
+<prov:Entity rdf:about="https://example.org/resource">
+		<prov:wasGeneratedBy>
+			<prov:Activity>
+				...
+				<prov:startedAtTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:startedAtTime>
+				<prov:endedAtTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:endedAtTime>
+			</prov:Activity>
+		</prov:wasGeneratedBy>
+	</prov:Entity>
+```
+
+Esempio completo
+
+```
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+	xmlns:foaf="http://xmlns.com/foaf/0.1/"
+	xmlns:prov="http://www.w3.org/ns/prov#">
+	<prov:Entity rdf:about="https://example.org/resource">
+		<prov:wasGeneratedBy>
+			<prov:Activity>
+				<rdfs:comment><![CDATA[Attività di inserimento manuale]]></rdfs:comment>
+				<prov:wasAssociatedWith>
+					<foaf:Agent rdf:about="https://w3id.org/ecodigit/person/mario.rossi">
+						<foaf:name>Mario Rossi</foaf:name>
+					</foaf:Agent>
+				</prov:wasAssociatedWith>
+				<prov:used rdf:resource="https://example.org/fonte1" />
+				<prov:startedAtTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:startedAtTime>
+				<prov:endedAtTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-05-01T03:40:00Z</prov:endedAtTime>
+			</prov:Activity>
+		</prov:wasGeneratedBy>
+	</prov:Entity>
+
+</rdf:RDF>
 ```
