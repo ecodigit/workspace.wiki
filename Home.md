@@ -5,9 +5,8 @@ Questo Wiki contiene le linee guida per specificare i dati seguendo il modello d
 - [[Progetto|Progetto]] 
 - [[Oggetto|Oggetto]]
 
-Nelle seguenti pagine vengono fornite delle ulteriori indicazioni al fine di supportare la conversione dal modello dati sorgente al modello di ingresso EcoDigit.
+Nelle seguenti pagine vengono fornite delle ulteriori indicazioni al fine di supportare la conversione dal modello dati sorgente al modello di ingresso EcoDigit o modellare delle informazioni trasversali a tutte le tipologie di entità (e.g. localizzazione spaziale o provenance degli oggetti).
 
 - [[Conversione da tipi CNR-DL a tipi EcoDigit|Tipi-CNR-DL]]
 - [[Localizzazione|Localizzazione]]
 - [[Provenance entità|Provenance]]
-
