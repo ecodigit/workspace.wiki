@@ -1,4 +1,7 @@
-Questo Wiki contiene le linee guida per specificare i dati seguendo il modello di ingresso EcoDigit. Per ogni tipo di entità, sarà definita una pagina dove verranno fornite le relative linee guida.
+Questo Wiki contiene le linee guida per specificare i dati seguendo il modello di ingresso EcoDigit. 
+Per ogni tipo di entità, sarà definita una pagina dove verranno fornite le relative linee guida.
+Le linee guida elencheranno le ontologie usate per descrivere i vari tipi di entità e forniranno un esempio che mostrerà come usare il modello per descrivere i dati relativi ad una certa entità.
+Gli esempi saranno forniti secondo in formato RDF/XML.
 
 - [[Persona|Persona]] 
 - [[Organizzazione|Organizzazione]] 
