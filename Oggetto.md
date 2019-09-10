@@ -43,6 +43,21 @@ Tutti gli oggetti devono essere specificati come risorse appartenti alla classe 
 	...
 </rdf:Description>
 ```
+
+Opzionalmente agli oggetti potrà essere dato un tipo secondo la classificazione definita nel progetto EcoDigit, come segue.
+
+```
+<rdf:Description rdf:about="https://w3id.org/ecodigit/publication/Lodi2017Semantic">
+	<rdf:type>
+		<rdf:Description rdf:about="https://w3id.org/ecodigit/resource/Articolo">
+			<rdfs:label xml:lang="it">Articolo</rdfs:label>
+		</rdf:Description>
+	</rdf:type>
+	...
+</rdf:Description>
+```
+La classificazione degli oggetti definita nel progetto EcoDigit prevede le seguenti classi: Articolo, Scheda informativa, Grafici, Immagini, Video, Cartografia e mappe tematiche, Esercitazioni, Ricostruzioni 3d di ambienti virtuali, Piani strategici, Fonti, Modelli, Scenari, App, Visori, Metadati, SHAPE File, Cartografia storica, Blogs, Infographic, News /Eventi, Mappatura ex ante e ex post, Mappatura modelli gestione, Risultati economico-finanziari, Governance, Quadri programmatici, Modelli formativi.
+
 ### Attributi di un oggetto
 
 Per specificare gli attributi di un oggetto si è scelto di usare il vocabolario [Dublin Core](http://dublincore.org/specifications/dublin-core/dcmi-terms/). 
@@ -220,6 +235,20 @@ La object property *subject* permette anche di classificare l'oggetto secondo gl
 			<foaf:name>Semantic Technology Laboratory</foaf:name>
 		</org:Organization>
 	</dc:contributor>
+	...
+</rdf:Description>
+```
+
+9. **Immagine.** E' possibile associare ad un oggetto una URL ad una immagine digitale che ne fornisce una anteprima.
+
+```
+<rdf:Description rdf:about="https://w3id.org/ecodigit/publication/Lodi2017Semantic">
+	...
+	<SM:hasImage>
+		<SM:Image>
+			<SM:URL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://example.org/img.png</SM:URL>
+		</SM:Image>
+	</SM:hasImage>
 	...
 </rdf:Description>
 ```
