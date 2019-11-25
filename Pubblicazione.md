@@ -69,7 +69,7 @@ https://w3id.org/ecodigit/publication/Lodi2017Semantic
 </rdf:Description>
 ```
 
-* **Abstract.** usare la proprietà ``bibo:abstract`` per alla pubblicazione il proprio abstract.
+* **Abstract.** usare la proprietà ``bibo:abstract`` per associare alla pubblicazione il proprio abstract.
 
  
 ```
@@ -92,7 +92,7 @@ https://w3id.org/ecodigit/publication/Lodi2017Semantic
 </rdf:Description>
 ```
 
-* **Identificativi di una pubblicazione.** è possibile specificare gli identificativi di una pubblicazione usando l'ontologia [Datacite](http://purl.org/spar/datacite) delle rete di ontologie SPAR. Nell'esempio viene mostrato come associare il DOI all'articolo Lodi2017Semantic. Datacite permette di specificare gli identificati secondo gli schemi più comuniarkni, arxivni, bibcodeni, doini,  ean13ni, eissnni, handleni, infourini, isbnni, issnni, istcni, lissnni, local  resource identifier schemeni, lsidni, nihmsidni, ocini, piini, pmcidni, pmidni, purlni, sicini, upcni, urini, urlni, urnniark, arxiv, bibcode, doi, ean13,  eissn, handle, infouri, isbn, issn, istc, lissn, local resource identifier  scheme, lsid, nihmsid, oci, pii, pmcid, pmid, purl, sici, upc, uri, url, urn.  Per quelli non definiti usare il seguente schema di uri ``https://w3id.org/ecodigit/resource/[nome schema]`` e.g. ``https://w3id.org/ecodigit/resource/googlescholar`` specificando il nome del servizio (e.g. Google Scholar) e la URL alla homepage.
+* **Identificativi di una pubblicazione.** è possibile specificare gli identificativi di una pubblicazione usando l'ontologia [Datacite](http://purl.org/spar/datacite) della rete di ontologie SPAR. Nell'esempio viene mostrato come associare il DOI all'articolo Lodi2017Semantic. Datacite permette di specificare gli identificati secondo gli schemi più comuniarkni, arxivni, bibcodeni, doini,  ean13ni, eissnni, handleni, infourini, isbnni, issnni, istcni, lissnni, local  resource identifier schemeni, lsidni, nihmsidni, ocini, piini, pmcidni, pmidni, purlni, sicini, upcni, urini, urlni, urnniark, arxiv, bibcode, doi, ean13,  eissn, handle, infouri, isbn, issn, istc, lissn, local resource identifier  scheme, lsid, nihmsid, oci, pii, pmcid, pmid, purl, sici, upc, uri, url, urn.  Per quelli non definiti usare il seguente schema di uri ``https://w3id.org/ecodigit/resource/[nome schema]`` e.g. ``https://w3id.org/ecodigit/resource/googlescholar`` specificando il nome del servizio (e.g. Google Scholar) e la URL alla homepage.
 
 ```
 <rdf:Description rdf:about="https://w3id.org/ecodigit/publication/Lodi2017Semantic">
