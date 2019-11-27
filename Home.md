@@ -3,9 +3,9 @@ Per ogni tipo di entità, sarà definita una pagina dove verranno fornite le rel
 Le linee guida elencheranno le ontologie usate per descrivere i vari tipi di entità e forniranno un esempio che mostrerà come usare il modello per descrivere i dati relativi ad una certa entità.
 Gli esempi saranno forniti secondo in formato RDF/XML.
 
-- [[Persona|Persona]] 
+<!-- - [[Persona|Persona]] 
 - [[Organizzazione|Organizzazione]] 
-- [[Progetto|Progetto]] 
+- [[Progetto|Progetto]] -->
 - [[Oggetto|Oggetto]]
 
 Nelle seguenti pagine vengono fornite delle ulteriori indicazioni al fine di supportare la conversione dal modello dati sorgente al modello di ingresso EcoDigit o modellare delle informazioni trasversali a tutte le tipologie di entità (e.g. localizzazione spaziale o provenance degli oggetti).
