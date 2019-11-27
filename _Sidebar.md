@@ -1,6 +1,6 @@
-* [[Persona|Persona]] 
+<!-- * [[Persona|Persona]] 
 * [[Organizzazione|Organizzazione]] 
-* [[Progetto|Progetto]] 
+* [[Progetto|Progetto]] -->
 * [[Oggetto|Oggetto]]
   * [[Pubblicazione|Pubblicazione]]
 * [[Supporto]]
