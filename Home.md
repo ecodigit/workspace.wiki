@@ -7,6 +7,8 @@ Gli esempi saranno forniti secondo in formato RDF/XML.
 - [[Organizzazione|Organizzazione]] 
 - [[Progetto|Progetto]] -->
 - [[Oggetto|Oggetto]]
+    * [[Ambienti Virtuali|Ambienti Virtuali]]
+      * [[Modelli 3D|Modelli 3D]]
 
 Nelle seguenti pagine vengono fornite delle ulteriori indicazioni al fine di supportare la conversione dal modello dati sorgente al modello di ingresso EcoDigit o modellare delle informazioni trasversali a tutte le tipologie di entità (e.g. localizzazione spaziale o provenance degli oggetti).
 
