@@ -8,7 +8,7 @@ TODO
 
 Intento: Dammi nome e descrizione in italiano e in inglese (se disponibili) di un certo modello 3D (e.g. identificato dalla URI <https://w3id.org/ecodigit/object/enea/trono_corsini>)
 
-#### Query
+#### Query
 ```
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 
