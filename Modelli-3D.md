@@ -116,4 +116,44 @@ SELECT DISTINCT ?url  WHERE {
 
 ### CQ7
 
-Intento: Dammi tutti gli hotspot di un certo modello 
+Intento: Dammi il nome e la descrizione degli hotpspot di un certo modello (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>).
+
+```
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX l0: <https://w3id.org/italia/onto/l0/>
+SELECT DISTINCT ?titolo ?descrizione WHERE {
+ <https://w3id.org/ecodigit/object/saccone/porta_latina> <https://w3id.org/ecodigit/ontology/virtualEnvironments/hasHotspot> ?hotspot .
+ ?hotspot dc:relation ?object .
+  OPTIONAL {?object dc:title ?titolo .}
+  OPTIONAL {?object l0:description ?descrizione .}
+}
+``` 
+
+### CQ8
+
+Intento: Dammi unità di misura di una visualizzazione associata ad un modello 3D (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>).
+
+```
+PREFIX ve: <https://w3id.org/ecodigit/ontology/virtualEnvironments/>
+PREFIX MU: <https://w3id.org/italia/onto/MU/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?unitaDiMisura WHERE {
+ <https://w3id.org/ecodigit/object/saccone/porta_latina> ve:hasVisualization ?visualization .
+ ?visualization ve:hasScale ?scale .
+ ?scale MU:hasMeasurementUnit ?mu .
+ ?mu rdfs:label ?unitaDiMisura
+}
+```
+
+### CQ9
+
+Intento: Verifica che la visualizzazione associata ad un certo modello 3D (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>) sia orientata rispetto all'asse Z.
+
+
+```
+PREFIX ve: <https://w3id.org/ecodigit/ontology/virtualEnvironments/>
+SELECT DISTINCT ?orientamentoSuAsseZ WHERE {
+ <https://w3id.org/ecodigit/object/saccone/porta_latina> ve:hasVisualization ?visualization .
+ ?visualization ve:isOrientedAlongZAxis ?orientamentoSuAsseZ
+}
+```
