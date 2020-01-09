@@ -101,6 +101,19 @@ SELECT  ?hasSubModels  ?hasHotspots WHERE {
   <https://w3id.org/ecodigit/object/enea/trono_corsini> ve:containsHotspot ?hasHotspots .
 }
 ```
+### CQ6
 
+Intento: Dammi tutti i sottomodelli di un certo modello  (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>) con le relative url.
 
+```
+PREFIX ve: <https://w3id.org/ecodigit/ontology/virtualEnvironments/>
 
+SELECT DISTINCT ?url  WHERE {
+  <https://w3id.org/ecodigit/object/saccone/porta_latina> <https://w3id.org/ecodigit/ontology/virtualEnvironments/hasSubModel> ?submodel .
+  ?submodel <https://w3id.org/italia/onto/SM/URL> ?url .
+}
+```
+
+### CQ7
+
+Intento: Dammi tutti gli hotspot di un certo modello 
