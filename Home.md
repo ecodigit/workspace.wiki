@@ -3,9 +3,9 @@ Per ogni tipo di entità, sarà definita una pagina dove verranno fornite le rel
 Le linee guida elencheranno le ontologie usate per descrivere i vari tipi di entità e forniranno un esempio che mostrerà come usare il modello per descrivere i dati relativi ad una certa entità.
 Gli esempi saranno forniti secondo in formato RDF/XML.
 
-<!-- - [[Persona|Persona]] 
+<!-- - [[Persona|Persona]] -->
+<!-- - [[Progetto|Progetto]] -->
 - [[Organizzazione|Organizzazione]] 
-- [[Progetto|Progetto]] -->
 - [[Oggetto|Oggetto]]
     * [[Ambienti Virtuali|Ambienti Virtuali]]
       * [[Modelli 3D|Modelli 3D]]
