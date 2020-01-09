@@ -25,6 +25,9 @@ SELECT ?title ?descriptionIt ?descriptionEN WHERE {
 }
 ```
 
+***
+
+
 ### CQ2
 
 Intento: Dammi, se disponibili le seguenti informazioni di un certo modello di un certo modello 3D (e.g. identificato dalla URI <https://w3id.org/ecodigit/object/enea/trono_corsini>):
@@ -50,6 +53,7 @@ SELECT  ?annoCreazione  ?authorString ?URI WHERE {
   }
 }
 ```
+***
 
 ### CQ3
 
@@ -69,6 +73,7 @@ SELECT  ?org  ?name WHERE {
   }
 }
 ```
+***
 
 ### CQ4
 
@@ -85,6 +90,7 @@ SELECT  (str(?k) AS ?keyword) WHERE {
   }
 }
 ```
+***
 
 ### CQ5
 
@@ -101,9 +107,14 @@ SELECT  ?hasSubModels  ?hasHotspots WHERE {
   <https://w3id.org/ecodigit/object/enea/trono_corsini> ve:containsHotspot ?hasHotspots .
 }
 ```
+
+***
+
 ### CQ6
 
 Intento: Dammi tutti i sottomodelli di un certo modello  (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>) con le relative url.
+
+#### Query
 
 ```
 PREFIX ve: <https://w3id.org/ecodigit/ontology/virtualEnvironments/>
@@ -114,9 +125,14 @@ SELECT DISTINCT ?url  WHERE {
 }
 ```
 
+***
+
 ### CQ7
 
 Intento: Dammi il nome e la descrizione degli hotpspot di un certo modello (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>).
+
+#### Query
+
 
 ```
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
@@ -129,9 +145,14 @@ SELECT DISTINCT ?titolo ?descrizione WHERE {
 }
 ``` 
 
+***
+
 ### CQ8
 
 Intento: Dammi unità di misura di una visualizzazione associata ad un modello 3D (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>).
+
+#### Query
+
 
 ```
 PREFIX ve: <https://w3id.org/ecodigit/ontology/virtualEnvironments/>
@@ -145,9 +166,14 @@ SELECT DISTINCT ?unitaDiMisura WHERE {
 }
 ```
 
+***
+
 ### CQ9
 
 Intento: Verifica che la visualizzazione associata ad un certo modello 3D (e.g. <https://w3id.org/ecodigit/object/saccone/porta_latina>) sia orientata rispetto all'asse Z.
+
+#### Query
+
 
 
 ```
