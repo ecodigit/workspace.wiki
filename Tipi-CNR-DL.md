@@ -71,7 +71,7 @@ L'URI della classe viene costruita come concatenando la stringa `https://w3id.or
 |2406|Libro|Indice|fabio:Index|
 |2407|Libro|Pubblicazione di fonti inedite||
 |2408|Libro|Manuale/libro di testo||
-|2409|Libro|Bibliografia|fabio:Biography|
+|2409|Libro|Bibliografia||
 |2410|Libro|Catalogo||
 |2411|Libro|Antologia|fabio:Anthology|
 |2501|Curatela|Curatela di monografia/trattato scientifico||
